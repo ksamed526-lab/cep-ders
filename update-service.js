@@ -46,7 +46,6 @@ export async function checkForUpdate() {
       Alert.alert('Güncel', 'Cep Ders için yeni sürüm bulunamadı.');
     }
   } catch (error) {
-    console.log('[update-debug] caught:', error && error.message, JSON.stringify(error && error.message));
     if (error && (error.message === 'manifest-http' || error.message === 'manifest-invalid')) {
       Alert.alert('Güncelleme kontrol edilemedi', 'Güncelleme sunucusundan bilgi alınamadı. Lütfen daha sonra tekrar dene.');
     } else {
