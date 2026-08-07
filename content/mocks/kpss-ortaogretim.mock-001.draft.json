@@ -1,0 +1,27 @@
+[
+  {
+    "id": "mock-kpss-ortaogretim-001",
+    "examId": "kpss-ortaogretim",
+    "type": "full",
+    "title": "KPSS Ortaöğretim Taslak Deneme 001 (yapı doğrulama fikstürü)",
+    "sequence": 1,
+    "questionIds": [
+      "q-kpss-tr-0001",
+      "q-kpss-ma-0001",
+      "q-kpss-ta-0001",
+      "q-kpss-co-0001",
+      "q-kpss-va-0001"
+    ],
+    "durationMinutes": 130,
+    "blueprintVersion": "baseline-2024",
+    "contentVersion": "0.1.0",
+    "difficultyProfile": {
+      "easy": 0.2,
+      "medium": 0.6,
+      "hard": 0.2
+    },
+    "status": "draft",
+    "publishedAt": null,
+    "updatedAt": "2026-08-06"
+  }
+]

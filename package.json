@@ -1,9 +1,11 @@
 {
   "name": "cep-ders",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
+    "validate:content": "node scripts/validate-content.mjs",
+    "test": "node --test \"src/**/*.test.js\"",
     "start": "expo start --android",
     "android": "expo run:android",
     "prebuild:android": "expo prebuild --platform android",
@@ -13,10 +15,16 @@
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
+    "@shopify/react-native-skia": "2.2.12",
     "expo": "~54.0.0",
     "expo-intent-launcher": "~13.0.8",
     "react": "19.1.0",
     "react-native": "0.81.4",
+    "react-native-reanimated": "~4.1.1",
     "react-native-safe-area-context": "~5.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
   }
 }

@@ -1,0 +1,237 @@
+{
+  "packageId": "core-kpss-ortaogretim",
+  "version": "0.1.0",
+  "examIds": ["kpss-ortaogretim"],
+  "questions": [
+    {
+      "id": "q-kpss-tr-0001",
+      "version": 1,
+      "examId": "kpss-ortaogretim",
+      "sectionId": "general-ability",
+      "subjectId": "turkce",
+      "topicId": "paragraf",
+      "type": "single-choice",
+      "prompt": "Bir paragrafta ana düşünceyi bulmaya çalışan okur için en doğru yaklaşım aşağıdakilerden hangisidir?",
+      "options": [
+        { "id": "A", "text": "Her cümleyi aynı önem derecesinde değerlendirmek" },
+        { "id": "B", "text": "Yardımcı düşünceleri özetleyip bırakmak" },
+        { "id": "C", "text": "Paragrafın tamamını kapsayan tek yargıyı aramak" },
+        { "id": "D", "text": "Yalnızca ilk cümleyi ezberlemek" },
+        { "id": "E", "text": "Paragraftaki örnekleri sınıflandırmak" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Ana düşünce, paragrafın bütününü kapsayan ve diğer cümlelerin desteklediği temel yargıdır; yardımcı düşünceler bu yargıyı destekler.",
+      "difficulty": "easy",
+      "tags": ["taslak", "ornek"],
+      "source": {
+        "institution": "Cep Ders — özgün içerik",
+        "title": "Faz 1 taslak örnek",
+        "url": null,
+        "publishedAt": null,
+        "accessedAt": "2026-08-06"
+      },
+      "status": "draft",
+      "createdAt": "2026-08-06",
+      "updatedAt": "2026-08-06"
+    },
+    {
+      "id": "q-kpss-ma-0001",
+      "version": 1,
+      "examId": "kpss-ortaogretim",
+      "sectionId": "general-ability",
+      "subjectId": "matematik",
+      "topicId": "oran-oranti",
+      "type": "single-choice",
+      "prompt": "Bir araç sabit hızla hareket ederken kat ettiği yol iki katına çıkarılırsa geçen süre için hangisi söylenebilir?",
+      "options": [
+        { "id": "A", "text": "Yarıya iner" },
+        { "id": "B", "text": "Değişmez" },
+        { "id": "C", "text": "İki katına çıkar" },
+        { "id": "D", "text": "Dört katına çıkar" },
+        { "id": "E", "text": "Yalnızca aracın yakıt tüketimine bağlıdır" }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Sabit hızda süre, yolla doğru orantılıdır: süre = yol / hız. Yol iki katına çıkarsa süre de iki katına çıkar.",
+      "difficulty": "easy",
+      "tags": ["taslak", "ornek"],
+      "source": {
+        "institution": "Cep Ders — özgün içerik",
+        "title": "Faz 1 taslak örnek",
+        "url": null,
+        "publishedAt": null,
+        "accessedAt": "2026-08-06"
+      },
+      "status": "draft",
+      "createdAt": "2026-08-06",
+      "updatedAt": "2026-08-06"
+    },
+    {
+      "id": "q-kpss-ta-0001",
+      "version": 1,
+      "examId": "kpss-ortaogretim",
+      "sectionId": "general-culture",
+      "subjectId": "tarih",
+      "topicId": "milli-mucadele",
+      "type": "single-choice",
+      "prompt": "23 Nisan 1920'de Ankara'da toplanan ve millî mücadeleyi yürüten meclis aşağıdakilerden hangisidir?",
+      "options": [
+        { "id": "A", "text": "Son Osmanlı Mebusan Meclisi" },
+        { "id": "B", "text": "Büyük Millet Meclisi" },
+        { "id": "C", "text": "Şûrâ-yı Devlet" },
+        { "id": "D", "text": "Meclis-i Âyan" },
+        { "id": "E", "text": "Dâr-ı Şûrâ" }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Büyük Millet Meclisi 23 Nisan 1920'de Ankara'da açılmış ve millî mücadelenin siyasi merkezi olmuştur.",
+      "difficulty": "easy",
+      "tags": ["taslak", "ornek"],
+      "source": {
+        "institution": "Cep Ders — özgün içerik",
+        "title": "Faz 1 taslak örnek",
+        "url": null,
+        "publishedAt": null,
+        "accessedAt": "2026-08-06"
+      },
+      "status": "draft",
+      "createdAt": "2026-08-06",
+      "updatedAt": "2026-08-06"
+    },
+    {
+      "id": "q-kpss-co-0001",
+      "version": 1,
+      "examId": "kpss-ortaogretim",
+      "sectionId": "general-culture",
+      "subjectId": "cografya",
+      "topicId": "turkiyenin-fiziki-cografyasi",
+      "type": "single-choice",
+      "prompt": "Türkiye'nin iklim çeşitliliğini ETKİLEYEN temel etkenler arasında aşağıdakilerden hangisi sayılamaz?",
+      "options": [
+        { "id": "A", "text": "Enlem konumu" },
+        { "id": "B", "text": "Yükselti ve yer şekilleri" },
+        { "id": "C", "text": "Denize göre konum" },
+        { "id": "D", "text": "Basınç ve rüzgâr sistemleri" },
+        { "id": "E", "text": "Bitki örtüsünün dağılışı" }
+      ],
+      "correctOptionId": "E",
+      "explanation": "Bitki örtüsünün dağılışı iklimin bir sonucudur; iklimi etkileyen temel etkenler arasında sayılmaz. İklim, öncelikle enlem, yükselti, denize göre konum ve atmosfer dolaşımıyla şekillenir.",
+      "difficulty": "medium",
+      "tags": ["taslak", "ornek"],
+      "source": {
+        "institution": "Cep Ders — özgün içerik",
+        "title": "Faz 1 taslak örnek",
+        "url": null,
+        "publishedAt": null,
+        "accessedAt": "2026-08-06"
+      },
+      "status": "draft",
+      "createdAt": "2026-08-06",
+      "updatedAt": "2026-08-06"
+    },
+    {
+      "id": "q-kpss-va-0001",
+      "version": 1,
+      "examId": "kpss-ortaogretim",
+      "sectionId": "general-culture",
+      "subjectId": "vatandaslik",
+      "topicId": "yasama",
+      "type": "single-choice",
+      "prompt": "Türkiye Büyük Millet Meclisinin görev ve yetkileri arasında aşağıdakilerden hangisi yer alır?",
+      "options": [
+        { "id": "A", "text": "Kanun koymak, değiştirmek ve kaldırmak" },
+        { "id": "B", "text": "Yürütme yetkisini tek başına kullanmak" },
+        { "id": "C", "text": "Yargıtay dairelerini yönetmek" },
+        { "id": "D", "text": "İllerin idari denetimini yürütmek" },
+        { "id": "E", "text": "Parti kapatma davalarını açmak" }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kanun yapmak, değiştirmek ve kaldırmak TBMM'nin temel yasama görevidir; diğer seçeneklerdeki yetkiler yürütme ve yargı organlarına aittir.",
+      "difficulty": "easy",
+      "tags": ["taslak", "ornek"],
+      "source": {
+        "institution": "Cep Ders — özgün içerik",
+        "title": "Faz 1 taslak örnek",
+        "url": null,
+        "publishedAt": null,
+        "accessedAt": "2026-08-06"
+      },
+      "status": "draft",
+      "createdAt": "2026-08-06",
+      "updatedAt": "2026-08-06"
+    },
+    {
+      "id": "q-kpss-gu-0001",
+      "version": 1,
+      "examId": "kpss-ortaogretim",
+      "sectionId": "general-culture",
+      "subjectId": "guncel-bilgiler",
+      "topicId": "turkiye-gundemi",
+      "type": "single-choice",
+      "prompt": "ŞEMA FİKSTÜRÜ: Bu soru gerçek bir güncel bilgi iddiası taşımaz; veri modelini göstermek için örnektir. Güncel bilgiler kapsamındaki bir soru yayımlanmadan önce aşağıdakilerden hangisi ZORUNLUDUR?",
+      "options": [
+        { "id": "A", "text": "Soruya tarih ve kaynak bilgisinin eklenmiş olması" },
+        { "id": "B", "text": "Soru metninin bir haber sitesinden birebir kopyalanması" },
+        { "id": "C", "text": "Bilginin yalnızca sosyal medyada paylaşılmış olması" },
+        { "id": "D", "text": "Önceki aya ait bilgilerin silinmesi" },
+        { "id": "E", "text": "Soruya resmî sınav sorusu etiketi verilmesi" }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Cep Ders güncel bilgiler kurallarına göre her bilgi tarih ve kaynak içermeli, haber metni kopyalanmamalı, eski bilgiler silinmemeli ve sorular resmî sınav sorusu gibi sunulmamalıdır.",
+      "difficulty": "easy",
+      "tags": ["fikstur", "sema"],
+      "source": {
+        "institution": "Cep Ders — özgün içerik",
+        "title": "Güncel bilgiler şema fikstürü",
+        "url": null,
+        "publishedAt": null,
+        "accessedAt": "2026-08-06"
+      },
+      "status": "draft",
+      "factDate": "2026-08-06",
+      "validFrom": "2026-08-06",
+      "validUntil": null,
+      "reviewBy": "2026-09-01",
+      "currentStatus": "fixture",
+      "createdAt": "2026-08-06",
+      "updatedAt": "2026-08-06"
+    }
+  ],
+  "mocks": [
+    {
+      "id": "mock-kpss-ortaogretim-001",
+      "examId": "kpss-ortaogretim",
+      "type": "full",
+      "title": "KPSS Ortaöğretim Taslak Deneme 001 (yapı doğrulama fikstürü)",
+      "sequence": 1,
+      "questionIds": [
+        "q-kpss-tr-0001",
+        "q-kpss-ma-0001",
+        "q-kpss-ta-0001",
+        "q-kpss-co-0001",
+        "q-kpss-va-0001"
+      ],
+      "durationMinutes": 130,
+      "blueprintVersion": "baseline-2024",
+      "contentVersion": "0.1.0",
+      "difficultyProfile": {
+        "easy": 0.2,
+        "medium": 0.6,
+        "hard": 0.2
+      },
+      "status": "draft",
+      "publishedAt": null,
+      "updatedAt": "2026-08-06"
+    }
+  ],
+  "current": [
+    {
+      "id": "q-kpss-gu-0001",
+      "subjectId": "guncel-bilgiler",
+      "factDate": "2026-08-06",
+      "validFrom": "2026-08-06",
+      "validUntil": null,
+      "reviewBy": "2026-09-01",
+      "currentStatus": "fixture",
+      "period": "2026-08"
+    }
+  ]
+}

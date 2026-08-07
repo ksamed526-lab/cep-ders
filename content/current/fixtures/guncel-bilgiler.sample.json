@@ -1,0 +1,38 @@
+[
+  {
+    "id": "q-kpss-gu-0001",
+    "version": 1,
+    "examId": "kpss-ortaogretim",
+    "sectionId": "general-culture",
+    "subjectId": "guncel-bilgiler",
+    "topicId": "turkiye-gundemi",
+    "type": "single-choice",
+    "prompt": "ŞEMA FİKSTÜRÜ: Bu soru gerçek bir güncel bilgi iddiası taşımaz; veri modelini göstermek için örnektir. Güncel bilgiler kapsamındaki bir soru yayımlanmadan önce aşağıdakilerden hangisi ZORUNLUDUR?",
+    "options": [
+      { "id": "A", "text": "Soruya tarih ve kaynak bilgisinin eklenmiş olması" },
+      { "id": "B", "text": "Soru metninin bir haber sitesinden birebir kopyalanması" },
+      { "id": "C", "text": "Bilginin yalnızca sosyal medyada paylaşılmış olması" },
+      { "id": "D", "text": "Önceki aya ait bilgilerin silinmesi" },
+      { "id": "E", "text": "Soruya resmî sınav sorusu etiketi verilmesi" }
+    ],
+    "correctOptionId": "A",
+    "explanation": "Cep Ders güncel bilgiler kurallarına göre her bilgi tarih ve kaynak içermeli, haber metni kopyalanmamalı, eski bilgiler silinmemeli ve sorular resmî sınav sorusu gibi sunulmamalıdır.",
+    "difficulty": "easy",
+    "tags": ["fikstur", "sema"],
+    "source": {
+      "institution": "Cep Ders — özgün içerik",
+      "title": "Güncel bilgiler şema fikstürü",
+      "url": null,
+      "publishedAt": null,
+      "accessedAt": "2026-08-06"
+    },
+    "status": "draft",
+    "factDate": "2026-08-06",
+    "validFrom": "2026-08-06",
+    "validUntil": null,
+    "reviewBy": "2026-09-01",
+    "currentStatus": "fixture",
+    "createdAt": "2026-08-06",
+    "updatedAt": "2026-08-06"
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "examId": "kpss-ortaogretim",
+  "note": "Bu konu ağacı ÇALIŞMA PLANIDIR. ÖSYM'nin resmî ayrıntılı soru dağılımı olarak sunulmaz; kılavuz yayımlandığında öğe bazında doğrulanır.",
+  "sections": [
+    { "id": "general-ability", "name": "Genel Yetenek", "subjectIds": ["turkce", "matematik"] },
+    { "id": "general-culture", "name": "Genel Kültür", "subjectIds": ["tarih", "cografya", "vatandaslik", "guncel-bilgiler"] }
+  ],
+  "subjects": [
+    {
+      "id": "turkce",
+      "sectionId": "general-ability",
+      "name": "Türkçe",
+      "topics": [
+        { "id": "sozcukte-anlam", "name": "Sözcükte Anlam" },
+        { "id": "cumlede-anlam", "name": "Cümlede Anlam" },
+        { "id": "paragraf", "name": "Paragraf" },
+        { "id": "dil-bilgisi", "name": "Dil Bilgisi" },
+        { "id": "yazim-ve-noktalama", "name": "Yazım ve Noktalama" },
+        { "id": "anlatim-bozuklugu", "name": "Anlatım Bozukluğu" }
+      ]
+    },
+    {
+      "id": "matematik",
+      "sectionId": "general-ability",
+      "name": "Matematik",
+      "topics": [
+        { "id": "temel-kavramlar", "name": "Temel Kavramlar" },
+        { "id": "sayilar", "name": "Sayılar" },
+        { "id": "bolunebilme", "name": "Bölünebilme" },
+        { "id": "oran-oranti", "name": "Oran-Orantı" },
+        { "id": "denklemler", "name": "Denklemler" },
+        { "id": "problemler", "name": "Problemler" },
+        { "id": "sayisal-mantik", "name": "Sayısal Mantık" },
+        { "id": "geometri", "name": "Geometri" },
+        { "id": "tablo-ve-grafik", "name": "Tablo ve Grafik" }
+      ]
+    },
+    {
+      "id": "tarih",
+      "sectionId": "general-culture",
+      "name": "Tarih",
+      "topics": [
+        { "id": "islamiyet-oncesi-turk-tarihi", "name": "İslamiyet Öncesi Türk Tarihi" },
+        { "id": "turk-islam-tarihi", "name": "Türk-İslam Tarihi" },
+        { "id": "osmanli-tarihi", "name": "Osmanlı Tarihi" },
+        { "id": "milli-mucadele", "name": "Millî Mücadele" },
+        { "id": "ataturk-ilke-ve-inkilaplari", "name": "Atatürk İlke ve İnkılapları" },
+        { "id": "cumhuriyet-tarihi", "name": "Cumhuriyet Tarihi" },
+        { "id": "cagdas-turk-ve-dunya-tarihi", "name": "Çağdaş Türk ve Dünya Tarihi" }
+      ]
+    },
+    {
+      "id": "cografya",
+      "sectionId": "general-culture",
+      "name": "Coğrafya",
+      "topics": [
+        { "id": "turkiyenin-fiziki-cografyasi", "name": "Türkiye'nin Fiziki Coğrafyası" },
+        { "id": "nufus-ve-yerlesme", "name": "Nüfus ve Yerleşme" },
+        { "id": "ekonomik-cografya", "name": "Ekonomik Coğrafya" },
+        { "id": "bolgeler", "name": "Bölgeler" },
+        { "id": "ulasim", "name": "Ulaşım" },
+        { "id": "dogal-afetler", "name": "Doğal Afetler" }
+      ]
+    },
+    {
+      "id": "vatandaslik",
+      "sectionId": "general-culture",
+      "name": "Vatandaşlık",
+      "topics": [
+        { "id": "temel-hukuk", "name": "Temel Hukuk" },
+        { "id": "anayasa", "name": "Anayasa" },
+        { "id": "temel-haklar", "name": "Temel Haklar" },
+        { "id": "yasama", "name": "Yasama" },
+        { "id": "yurutme", "name": "Yürütme" },
+        { "id": "yargi", "name": "Yargı" },
+        { "id": "idare", "name": "İdare" }
+      ]
+    },
+    {
+      "id": "guncel-bilgiler",
+      "sectionId": "general-culture",
+      "name": "Güncel Bilgiler",
+      "topics": [
+        { "id": "turkiye-gundemi", "name": "Türkiye Gündemi" },
+        { "id": "dunya-gundemi", "name": "Dünya Gündemi" },
+        { "id": "bilim-ve-teknoloji", "name": "Bilim ve Teknoloji" },
+        { "id": "kultur-ve-sanat", "name": "Kültür ve Sanat" },
+        { "id": "spor", "name": "Spor" },
+        { "id": "ekonomi-ve-sosyoekonomik-gelismeler", "name": "Ekonomi ve Sosyoekonomik Gelişmeler" },
+        { "id": "uluslararasi-kuruluslar", "name": "Uluslararası Kuruluşlar" }
+      ]
+    }
+  ],
+  "createdAt": "2026-08-06",
+  "updatedAt": "2026-08-06"
+}

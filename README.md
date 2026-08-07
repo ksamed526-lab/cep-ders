@@ -25,4 +25,28 @@ Resmi kitaplar EBA uzerinden incelenebilir:
 
 PDF dosyalari uygulamaya kopyalanmaz; telifli sayfa, görsel veya soru metni yeniden yayinlanmaz.
 
+## Icerik Yonetim Paneli
+
+`content-panel/` klasoru, uygulamanin soru/deneme/guncel bilgi icerigini ureten, inceleyen ve Faz 5 manifest
+formatinda yayinlayan web tabanli paneldir (React + Vite + TypeScript, Express backend, Supabase + yerel mod).
+
+```bash
+cd content-panel
+npm install
+npm run seed    # pilot veri: 120 soru, 5 deneme, 6 guncel, 3 kullanici
+npm run dev     # 5173 (arayuz) + 5174 (API); supabase .env yoksa yerel modda calisir
+```
+
+Yerel mod kullanicilari: `admin@cepders.local` (admin), `editor@cepders.local` (editor),
+`user@cepders.local` (user). Sifreler `server/seed.js` icindedir.
+
+Detay: `docs/PHASE-7-ADMIN.md`, kalite kontrolleri: `content-panel/docs/QA-CHECKLIST.md`.
+
+## Karalama Defteri (Faz 9)
+
+Soru cozme ve tam deneme ekranlarindaki `✎` butonuyla parmakla cizim yapilabilir. Karalamalar soru
+bazinda cihazda saklanir (`src/scratchpad.js` saf mantik + `@shopify/react-native-skia` cizim yuzeyi);
+deneme suresi karalama acikken akmaya devam eder. Ayarlar'dan kapatilabilir ve tum karalamalar
+silinebilir. Detay: `docs/PHASE-9-SCRATCHPAD.md`, QA: `docs/PHASE-9-QA.md`.
+
 Sonraki adimlar: kart destesi olusturma, SM-2 tekrar algoritmasi, JSON/CSV ice aktarma, arama, sesli telaffuz ve erisilebilirlik ayarlari.

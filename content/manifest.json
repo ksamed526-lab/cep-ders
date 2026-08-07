@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "appVersion": "0.2.0",
+  "note": "İçerik manifesti — APK güncelleme manifestinden (updates/update.json) ayrıdır. URL yapılandırması için bkz. src/content-config.js.",
+  "packages": [
+    {
+      "packageId": "core-kpss-ortaogretim",
+      "version": "0.1.0",
+      "packageType": "core",
+      "examIds": ["kpss-ortaogretim"],
+      "minimumAppVersion": "0.2.0",
+      "questionCount": 6,
+      "mockCount": 1,
+      "currentInfoCount": 1,
+      "packageUrl": "https://raw.githubusercontent.com/ksamed526-lab/cep-ders/main/content/packages/core-kpss-ortaogretim.v0.1.0.json",
+      "checksum": "fnv1a:f26b7c32",
+      "sizeBytes": 0,
+      "period": null,
+      "createdAt": "2026-08-06",
+      "updatedAt": "2026-08-06",
+      "status": "draft"
+    }
+  ]
+}

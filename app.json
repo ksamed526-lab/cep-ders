@@ -1,1 +1,1 @@
-{"expo":{"name":"Cep Ders","slug":"cep-ders","version":"0.1.2","orientation":"portrait","userInterfaceStyle":"light","platforms":["android"],"android":{"package":"com.mavikare.cepders","versionCode":3,"permissions":["REQUEST_INSTALL_PACKAGES"]}}}
+﻿{"expo":{"name":"Cep Ders","slug":"cep-ders","version":"0.2.0","orientation":"portrait","userInterfaceStyle":"light","platforms":["android"],"android":{"package":"com.mavikare.cepders","versionCode":5,"permissions":["REQUEST_INSTALL_PACKAGES"]}}}

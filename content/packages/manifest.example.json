@@ -1,0 +1,15 @@
+{
+  "packageId": "core-kpss-ortaogretim",
+  "packageType": "core",
+  "version": "1.0.0",
+  "examIds": ["kpss-ortaogretim"],
+  "minimumAppVersion": "0.2.0",
+  "questionCount": 6,
+  "mockCount": 1,
+  "currentInfoCount": 1,
+  "note": "Sayılar 2026-08-06 itibarıyla content/ deposundaki gerçek kayıtları yansıtır. Paket dağıtım sistemi Faz 5'te kurulacak; bu dosya şema örneğidir (checksum üretimi paketleme adımında yapılır).",
+  "createdAt": "2026-08-06",
+  "updatedAt": "2026-08-06",
+  "status": "draft",
+  "checksum": "sha256:<paketleme-adiminda-uretilir>"
+}

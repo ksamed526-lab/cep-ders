@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "kpss-ortaogretim",
+  "title": "KPSS Ortaöğretim",
+  "examType": "multiple-choice",
+  "cycle": "annual",
+  "cycleYear": null,
+  "structureVersion": "baseline-2024",
+  "structureNote": "Bu yapı 2024 KPSS Ortaöğretim yapısını başlangıç referansı olarak kullanır ve DEĞİŞMEZ RESMÎ yapı olarak sunulmaz. 2026 KPSS Ortaöğretim kılavuzu yayımlandığında 'verifyOnNewGuide' gereği bu dosya güncellenmeli, structureVersion artırılmalıdır.",
+  "baselineSource": {
+    "institution": "ÖSYM",
+    "guideName": "2024 KPSS Ortaöğretim Kılavuzu (referans)",
+    "url": "https://www.osym.gov.tr",
+    "urlNote": "Kılavuzun tam sayfa adresi doğrulandıktan sonra buraya eklenecektir; bağlantı önyargısız değildir, yayınlanmadan önce kontrol edilmelidir.",
+    "publishedAt": null,
+    "accessedAt": "2026-08-06"
+  },
+  "durationMinutes": 130,
+  "totalQuestionCount": 120,
+  "sections": [
+    {
+      "id": "general-ability",
+      "name": "Genel Yetenek",
+      "questionCount": 60,
+      "subjectIds": ["turkce", "matematik"]
+    },
+    {
+      "id": "general-culture",
+      "name": "Genel Kültür",
+      "questionCount": 60,
+      "subjectIds": ["tarih", "cografya", "vatandaslik", "guncel-bilgiler"]
+    }
+  ],
+  "subjects": [
+    { "id": "turkce", "sectionId": "general-ability", "name": "Türkçe", "questionCount": 30 },
+    { "id": "matematik", "sectionId": "general-ability", "name": "Matematik", "questionCount": 30 },
+    { "id": "tarih", "sectionId": "general-culture", "name": "Tarih", "questionCount": 27 },
+    { "id": "cografya", "sectionId": "general-culture", "name": "Coğrafya", "questionCount": 18 },
+    { "id": "vatandaslik", "sectionId": "general-culture", "name": "Vatandaşlık", "questionCount": 9 },
+    { "id": "guncel-bilgiler", "sectionId": "general-culture", "name": "Güncel Bilgiler", "questionCount": 6 }
+  ],
+  "scoring": {
+    "netFormula": "net = dogruSayisi - (yanlisSayisi / 4)",
+    "pointsPerCorrect": 1,
+    "wrongPenalty": 0.25,
+    "blankPenalty": 0,
+    "note": "Boş bırakılan sorular net hesabına girmez; yanlış cevaplar dörtte bir oranında düşer."
+  },
+  "verifyOnNewGuide": {
+    "required": true,
+    "trigger": "2026 KPSS Ortaöğretim kılavuzu yayımlandığında",
+    "checklist": [
+      "Soru sayılarını kılavuzdaki bölüm/konu dağılımıyla karşılaştır",
+      "Süreyi doğrula",
+      "structureVersion değerini güncelle",
+      "Baseline kaynağı güncel kılavuzla değiştir",
+      "Değişiklikten sonra npm run validate:content çalıştır"
+    ]
+  },
+  "createdAt": "2026-08-06",
+  "updatedAt": "2026-08-06"
+}
