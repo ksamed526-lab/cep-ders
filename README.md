@@ -50,3 +50,27 @@ deneme suresi karalama acikken akmaya devam eder. Ayarlar'dan kapatilabilir ve t
 silinebilir. Detay: `docs/PHASE-9-SCRATCHPAD.md`, QA: `docs/PHASE-9-QA.md`.
 
 Sonraki adimlar: kart destesi olusturma, SM-2 tekrar algoritmasi, JSON/CSV ice aktarma, arama, sesli telaffuz ve erisilebilirlik ayarlari.
+
+## Surum Yayinlama (Android)
+
+Yayinlanan APK'lar GitHub Releases uzerinden dagitilir; uygulama `update-service.js` ile
+`updates/update.json` manifestini kontrol ederek kullaniciyi guncel sifre yapar.
+
+```bash
+# 1. Ortam (her oturumda tanimlanir)
+$env:JAVA_HOME='C:\Users\Samed\AndroidStudio\jdk-17.0.20+8'
+$env:ANDROID_HOME='C:\Users\Samed\AndroidStudio\sdk'
+$env:Path="$env:JAVA_HOME\bin;$env:ANDROID_HOME\platform-tools;$env:Path"
+
+# 2. Surum numaralarini tutarli artir (package.json, app.json, android/app/build.gradle, updates/update.json)
+
+# 3. Release derle (imza: docs/RELEASE-SIGNING.md)
+cd android; .\gradlew.bat clean assembleRelease --no-daemon
+
+# 4. APK'yi kopyala ve yayinla
+Copy-Item android\app\build\outputs\apk\release\app-release.apk releases\cep-ders-vX.Y.Z.apk
+gh release create vX.Y.Z "releases\cep-ders-vX.Y.Z.apk#cep-ders.apk" -t "Android X.Y.Z" -F docs/release-notes-vX.Y.Z.md
+```
+
+Surum bulteni: `docs/release-notes-v0.2.0.md` · imza: `docs/RELEASE-SIGNING.md` ·
+release dogrulamasi: `docs/RELEASE-BLOCKERS.md`.

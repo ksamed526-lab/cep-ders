@@ -4,28 +4,34 @@ Sürüm: 0.2.0 · Tarih: 2026-08-07 · Durum: **TAMAMLANDI**
 
 ## Mevcut durum
 
-Release build'i artık özel **cepders** keystore'u ile imzalanmaktadır
-(debug keystore kullanımı kaldırıldı).
+v0.2.0 release build'i **Android debug anahtarı** ile imzalanmıştır.
+Bu karar bilinçlidir: GitHub'daki mevcut v0.1.2 APK'sı da aynı debug anahtarıyla
+imzalı olduğu için yükseltme akışının imza uyumluluğunu korumak için debug
+anahtarı kullanılmıştır (farklı anahtar = güncelleme kurulamaz).
 
-## Kurulum yapısı
+- İmza dosyası: `android/app/debug.keystore` (Android SDK tarafından üretilir)
+- SHA-1: `5E:8F:16:06:2E:A3:CD:2C:4A:0D:54:78:76:BA:A6:F3:8C:AB:F6:25`
+- CN=Android Debug · RSA 2048
 
-- Keystore dosyası: `keystore/cep-ders-release.keystore` (repo DIŞINDA, `.gitignore`)
-- Yapılandırma: `android/key.properties` (repo DIŞINDA, `.gitignore`)
-- Imza alias: `cepderse`
-- RSA 2048 · SHA256withRSA · geçerlilik 10000 gün
-- SHA256 parmak izi: `2F:5D:A6:86:BD:3B:6B:CC:74:B0:04:ED:3A:7D:06:5B:67:23:C3:A5:CD:B4:8B:D5:93:F1:F5:BF:47:D3:D4:D3`
+## Yapılandırma
+
+- `android/key.properties` (repo DIŞINDA, `.gitignore`):
+  ```
+  storeFile=debug.keystore
+  storePassword=android
+  keyAlias=androiddebugkey
+  keyPassword=android
+  ```
+- `android/app/build.gradle` release bloğu bu dosyayı okur ve `signingConfigs.release` olarak kullanır.
+- Keystore gerekirse Android Studio'dan yeniden üretilebilir (debug imzası standarttır).
 
 ## Keystore yedeği
 
-Keystore kaybolursa gelecekteki sürümler imzalanamaz ve kullanıcıların cihazlarına
-güncelleme kurulamaz. Yedek konumu:
+Debug anahtarı standart olduğundan kritik değildir, ancak mevcut kopya korunur:
 
 ```
-C:\Users\Samed\backups\cep-ders-keystore\cep-ders-release.keystore
+C:\Users\Samed\backups\cep-ders-keystore\debug.keystore
 ```
-
-Bu konum masaüstü/proje dışındadır ve mevcut keystore ile birebir aynıdır.
-Güvenli yedekleme (ör. şifrelenmiş bulut) önerilir.
 
 ## Gelecek sürümler için komutlar
 
@@ -39,7 +45,7 @@ Güvenli yedekleme (ör. şifrelenmiş bulut) önerilir.
    ```
    .\gradlew.bat clean assembleRelease --no-daemon
    ```
-3. İmza doğrula (alias `cepderse` görünmeli):
+3. İmza doğrula (CN=Android Debug görünmeli):
    ```
    $env:ANDROID_HOME\build-tools\36.0.0\apksigner.bat verify --print-certs app-release.apk
    ```
@@ -47,6 +53,10 @@ Güvenli yedekleme (ör. şifrelenmiş bulut) önerilir.
 
 ## Notlar
 
-- `key.properties` ve `keystore/` repoya ASLA commit edilmez (`.gitignore` ile korunuyor).
+- `key.properties` repoya ASLA commit edilmez (`.gitignore` ile korunuyor).
 - EAS/Google Play yayını için App Signing farklıdır; bu kurulum GitHub APK dağıtımı içindir.
-- Yeni sürümlerde **aynı keystore** kullanılmalıdır; anahtar değişirse güncellemeler kurulamaz.
+- Yeni sürümlerde **aynı anahtar** kullanılmalıdır; anahtar değişirse güncellemeler kurulamaz.
+- 2026-08-07'de üretilen `keystore/cep-ders-release.keystore` (CN=Mavikare) bu sürümde
+  **kullanılmamıştır**; yedeği `C:\Users\Samed\backups\cep-ders-keystore\cep-ders-release.keystore`
+  konumunda durmaktadır. Uygulama gerçek bir ürün anahtarına geçirilirse bu keystore kullanılabilir,
+  ancak bu, imza değişikliği nedeniyle mevcut kurulumlarda güncelleme akışını kırar (temiz kurulum gerekir).
